@@ -9,13 +9,14 @@ int main() {
     while (T--) {
         int N;
         cin >> N;
-        int cnt = 0;
+        long long cntStart = 0, cntLtime = 0;
         for (int i = 0; i < N; ++i) {
-            int d;
-            cin >> d;
-            if (d >= 1000) ++cnt;
+            string s;
+            cin >> s;
+            if (s == "START38") ++cntStart;
+            else if (s == "LTIME108") ++cntLtime;
         }
-        cout << cnt;
+        cout << cntStart << ' ' << cntLtime;
         if (T) cout << '\n';
     }
     return 0;
