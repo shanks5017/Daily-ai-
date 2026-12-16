@@ -7,14 +7,12 @@ int main() {
     int T;
     if(!(cin >> T)) return 0;
     while (T--) {
-        int b1, b2, b3;
-        cin >> b1 >> b2 >> b3;
-        int empty = (b1 == 0) + (b2 == 0) + (b3 == 0);
-        if (empty >= 2) {
-            cout << "Water filling time";
-        } else {
-            cout << "Not now";
-        }
+        long long X, Y;
+        cin >> X >> Y;
+        long long diff = Y - X;
+        long long ans = 0;
+        if (diff > 0) ans = (diff + 7) / 8;
+        cout << ans;
         if (T) cout << '\n';
     }
     return 0;
